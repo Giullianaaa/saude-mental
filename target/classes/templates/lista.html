@@ -1,0 +1,69 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Listar — Ambiente Escolar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="bg-light border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-2">
+      <div><img src="marcaifms.png" alt="IFMS" style="height:48px;"/></div>
+      <div><a th:href="@{/}"><h5 class="mb-0">Ambiente Escolar e Saúde Mental — o IF que queremos construir</h5></a></div>
+      <div>
+        <a th:href="@{/cadastro}" class="btn btn-outline-primary me-2">Cadastrar</a>
+        <a th:href="@{/lista}" class="btn btn-outline-secondary">Listar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <h3>Registros cadastrados</h3>
+
+    <div th:if="${listaCadastro.isEmpty}" class="alert alert-info">Nenhum registro encontrado.</div>
+
+    <table th:if="${!listaCadastro.isEmpty}" class="table table-striped">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>E-mail</th>
+          <th>Whatsapp</th>
+          <th>Mensagem</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr th:each="c : ${listaCadastro}">
+          <td th:text="${c.nome}"></td>
+          <td th:text="${c.email}"></td>
+          <td th:text="${c.whatsapp}"></td>
+          <td th:text="${c.mensagem}"></td>
+          <td>
+            <form th:action="@{/apagar/{id}(id=${c.id})}" method="get" onsubmit="return confirm('Deseja realmente excluir este registro?');" style="display:inline;">
+              
+              <button type="submit" class="btn btn-sm btn-danger" title="Excluir">
+                <!-- ícone simples usando texto — você pode trocar por um SVG ou font-awesome -->
+                ✖
+              </button>
+            </form>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-light border-top py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>&copy; 2025 — TLP II</div>
+      <div>Integrantes da equipe: Giulliana Coura e Ana Giulia Kanhet</div>
+      <div>Professor: Fábio Faria</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

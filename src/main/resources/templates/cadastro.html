@@ -1,0 +1,74 @@
+</html>
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Cadastrar — Ambiente Escolar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Cabeçalho (mesmo de index) -->
+  <header class="bg-light border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-2">
+      <div><img src="marcaifms.png" alt="IFMS" style="height:48px;"/></div>
+      <div><a th:href="@{/}"><h5 class="mb-0">Ambiente Escolar e Saúde Mental — o IF que queremos construir</h5></a></div>
+      <div>
+        <a th:href="@{/cadastro}" class="btn btn-outline-primary me-2">Cadastrar</a>
+        <a th:href="@{/lista}" class="btn btn-outline-secondary">Listar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <h3>Formulário de cadastro</h3>
+    <p class="text-muted">Todos os campos são obrigatórios.</p>
+    
+    <div class="alert alert-success alert-dismissible fade show"
+						th:if="${mensagem}">
+						<button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+						<span th:text="${mensagem}"></span>
+				</div>
+
+    <form th:action="@{/contatos}" th:object="${contato}" method="post" novalidate>
+      
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" th:field="*{nome}" id="nome" class="form-control" placeholder="Seu nome completo" required />
+        <div class="text-danger" th:if="${#fields.hasErrors('nome')}" th:errors="*{nome}"></div>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" th:field="*{email}" id="email" class="form-control" placeholder="seu@exemplo.com" required />
+        <div class="text-danger" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+      </div>
+
+      <div class="mb-3">
+        <label for="whatsapp" class="form-label">Whatsapp</label>
+        <input type="text" th:field="*{whatsapp}" id="whatsapp" class="form-control" placeholder="(99) 99999-9999" required />
+        <div class="text-danger" th:if="${#fields.hasErrors('whatsapp')}" th:errors="*{whatsapp}"></div>
+      </div>
+
+      <div class="mb-3">
+        <label for="mensagem" class="form-label">Mensagem</label>
+        <textarea th:field="*{mensagem}" id="mensagem" class="form-control" rows="2" required></textarea>
+        <div class="text-danger" th:if="${#fields.hasErrors('mensagem')}" th:errors="*{mensagem}"></div>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-light border-top py-3 fixed-bottom">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>&copy; 2025 — TLP II</div>
+      <div>Integrantes da equipe: Giulliana Coura e Ana Giulia Kanhet</div>
+      <div>Professor: Fábio Faria</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

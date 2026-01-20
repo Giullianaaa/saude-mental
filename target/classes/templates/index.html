@@ -1,0 +1,114 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Ambiente Escolar — IFMS</title>
+  <link rel="stylesheet"
+  	th:href="@{/bootstrap-4.1.3-dist/css/bootstrap.min.css}">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="bg-light border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-2">
+      <div class="d-flex align-items-center">
+        <img src="marcaifms.png" alt="IFMS" style="height:48px;"/>
+      </div>
+      <div>
+        <a th:href="@{/}" class="text-decoration-none"><h5 class="mb-0 text-center">Ambiente Escolar e Saúde Mental — o IF que queremos construir</h5></a>
+      </div>
+      <div>
+        <a th:href="@{/cadastro}" class="btn btn-outline-primary me-2">Cadastrar</a>
+        <a th:href="@{/lista}" class="btn btn-outline-secondary">Listar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="container my-4">
+    <p class="lead">Objetivo: Propor reflexões sobre o papel do IFMS na promoção da saúde mental e no bem-estar da comunidade acadêmica, utilizando os conhecimentos de desenvolvimento web aprendidos na disciplina Tópicos em Linguagem de Programação 2.</p>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-header">Bloco 1 — Perspectiva dos estudantes</div>
+          <div class="card-body">
+            <p>
+				A adolescência é um período muito importante da vida, marcado por descobertas e pela transição gradual para a vida adulta. Nesse processo, é comum que surjam preocupações como a escolha da futura profissão, a preparação para vestibulares, a busca por um emprego e o aumento das responsabilidades dentro e fora de casa.
+			</p>
+			<p>			Esses fatores podem influenciar o bem-estar físico e emocional dos estudantes. Além disso, o ambiente escolar pode trazer desafios adicionais: a carga de provas e trabalhos, a rotina intensa, as longas horas no campus e, por vezes, dificuldades de convivência. Em alguns momentos, o ambiente social pode se tornar hostil, com situações de desrespeito ou exclusão que abalam a confiança e a tranquilidade dos jovens.
+</p>
+			<p>No contexto do IFMS, também podem aparecer fatores estruturais que impactam a saúde emocional de estudantes e servidores, como a falta de espaços adequados para descanso e convivência, a sobrecarga de atividades acadêmicas ou administrativas, e o acesso limitado a serviços de apoio psicológico e de saúde.</p>
+			<p>Apesar desses desafios, é fundamental reforçar que o cuidado, o acolhimento e a construção de um ambiente mais saudável são possíveis e dependem da colaboração de todos. Criar espaços de diálogo, promover respeito mútuo, incentivar a busca por apoio e valorizar o bem-estar coletivo fortalece a esperança e contribui para prevenir o estresse e o adoecimento.</p>
+			
+			<p>			Assim, reconhecer essas condições não é um sinal de fraqueza, mas um passo importante para transformar o ambiente escolar em um lugar mais humano, acolhedor e seguro, onde cada pessoa possa aprender, conviver e crescer.
+</p>
+						
+									
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-header">Bloco 2 — Propostas e ações</div>
+		  <div class="card-body">
+		      <p>Para fortalecer a promoção da saúde mental no IFMS, é possível inspirar-se em programas já implementados com sucesso em outras instituições de ensino. Essas iniciativas mostram que ações contínuas, integradas e baseadas em evidências podem melhorar significativamente o bem-estar de estudantes e servidores (OMS, World Mental Health Report, 2022).</p>
+
+		      <p>Um exemplo relevante é o Programa de Saúde Mental dos Estudantes, desenvolvido pela Secretaria de Educação do Distrito Federal. O programa reúne ações de escuta qualificada, acolhimento, apoio psicossocial e educação em saúde, articulando as escolas à Rede de Atenção Psicossocial (RAPS), conforme orientado pelo Ministério da Saúde (BRASIL, Ministério da Saúde, 2011). Essa experiência comprova que políticas educacionais voltadas ao cuidado emocional podem ser implementadas de forma efetiva na rede pública, trazendo impacto positivo direto na vida dos estudantes.</p>
+
+		      <p>Outro programa inspirador é o EscolaQPrevine, desenvolvido em parceria com instituições como a Fiocruz. Essa iniciativa tem como foco o fortalecimento de habilidades socioemocionais na comunidade escolar, bem como a formação de “multiplicadores” — estudantes e educadores capacitados para promover ambientes mais seguros, acolhedores e colaborativos (FIOCRUZ, 2020). A adoção de oficinas, rodas de conversa, espaços de escuta e atividades de desenvolvimento emocional no IFMS poderia contribuir para reduzir tensões cotidianas, fortalecer vínculos e promover uma convivência mais saudável entre todos os membros da comunidade acadêmica.</p>
+
+		      <p>Esses programas demonstram que a promoção da saúde mental nas escolas não é apenas possível, mas necessária. Adaptar práticas semelhantes à realidade do IFMS representa um passo importante para construir um ambiente educacional mais humano, acolhedor e atento às necessidades emocionais de seus estudantes e servidores.</p>
+
+		      <p><b>Referências:</b></p>
+
+		      <p>
+		          BRASIL. Ministério da Saúde. Rede de Atenção Psicossocial (RAPS): orientações e diretrizes. Brasília: Ministério da Saúde, 2011.
+		          Disponível em:
+		          <a href="https://bvsms.saude.gov.br/bvs/publicacoes/instrutivo_tecnico_raps_sus.pdf" target="_blank">https://bvsms.saude.gov.br/bvs/publicacoes/instrutivo_tecnico_raps_sus.pdf</a>.
+		          Acesso em: 6 dez. 2025.
+		      </p>
+
+		      <p>
+		          FIOCRUZ. Programa EscolaQPrevine: práticas de promoção da saúde mental em escolas. Rio de Janeiro: Fundação Oswaldo Cruz, 2020.
+		          Disponível em:
+		          <a href="https://ideiasus.fiocruz.br/praticas/programa-escolaqprevine/" target="_blank">https://ideiasus.fiocruz.br/praticas/programa-escolaqprevine/</a>.
+		      </p>
+
+		      <p>
+		          ORGANIZAÇÃO MUNDIAL DA SAÚDE (OMS). World Mental Health Report: Transforming mental health for all. Geneva: World Health Organization, 2022.
+		          Disponível em:
+		          <a href="https://www.who.int/teams/mental-health-and-substance-use/world-mental-health-report" target="_blank">https://www.who.int/teams/mental-health-and-substance-use/world-mental-health-report</a>.
+		          Acesso em: 6 dez. 2025.
+		      </p>
+
+		      <p>
+		          SECRETARIA DE ESTADO DE EDUCAÇÃO DO DISTRITO FEDERAL. Programa de Saúde Mental dos Estudantes. Brasília: SEEDF, 2023.
+		          Disponível em:
+		          <a href="https://www.educacao.df.gov.br/seedf-institui-programa-sobre-saude-mental-dos-estudantes/" target="_blank">https://www.educacao.df.gov.br/seedf-institui-programa-sobre-saude-mental-dos-estudantes/</a>.
+		          Acesso em: 6 dez. 2025.
+		      </p>
+		  </div>
+
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <p class="small">Cuidar da saúde mental significa reconhecer nossos limites, buscar apoio quando necessário e entender que pedir ajuda é uma atitude responsável e madura. Ninguém precisa enfrentar suas dificuldades sozinho. CVV:188</p>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-light border-top py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>&copy; 2025 — TLP II</div>
+      <div>Integrantes da equipe: Giulliana Coura e Ana Giulia Kanhet</div>
+      <div>Professor: Fábio Faria</div>
+    </div>
+  </footer>
+
+  <script th:src="@{/jquery-3.7.1-dist/jquery-3.7.1.min.js}"></script>
+  <script th:src="@{/bootstrap-4.1.3-dist/js/bootstrap.min.js}"></script>
+</body>
+</html>
